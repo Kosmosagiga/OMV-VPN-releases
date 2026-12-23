@@ -2,15 +2,15 @@
   "schema": 1,
   "channel": "stable",
   "app": {
-    "versionCode": 10000,
-    "versionName": "1.0.0",
+    "versionCode": 10001,
+    "versionName": "1.0.1",
     "minSdk": 24,
-    "apk": "omv-vpn-1.0.0.apk",
-    "apk_url": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/v1.0.0/omv-vpn-1.0.0.apk",
-    "sha256": "b96673d3505a1e901f992415fe0987a41819efead7ff2f52d9d1a22c8157a7bc",
-    "size": 48370560,
+    "apk": "omv-vpn-1.0.1.apk",
+    "apk_url": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/v1.0.1/omv-vpn-1.0.1.apk",
+    "sha256": "e4a7b3d09d3b1cff1dfa3d029125759361a3fb017b3ff3820c5afd9ee707b956",
+    "size": 48370892,
     "changelog": [
-      "OMV-VPN 1.0.0"
+      "OMV-VPN 1.0.1"
     ]
   },
   "core": {
@@ -18,14 +18,14 @@
     "version": "1.14.10-lx.59"
   },
   "stack": {
-    "version": "1.0.0",
-    "tag": "stack-v1.0.0",
-    "manifest": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/stack-v1.0.0/manifest.json",
-    "artifact": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/stack-v1.0.0/omv-stack-1.0.0.tar.gz"
+    "version": "1.1.0",
+    "tag": "stack-v1.1.0",
+    "manifest": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/stack-v1.1.0/manifest.json",
+    "artifact": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/stack-v1.1.0/omv-stack-1.1.0.tar.gz"
   },
   "protocols": {
     "version": 1,
-    "url": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/stack-v1.0.0/protocols.json"
+    "url": "https://github.com/Kosmosagiga/OMV-VPN-releases/releases/download/stack-v1.1.0/protocols.json"
   },
-  "generated_at": "2026-12-23T09:28:08Z"
+  "generated_at": "2026-12-23T13:44:01Z"
 }
